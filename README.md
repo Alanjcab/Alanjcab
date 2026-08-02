@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hola, soy Alan Julián Cabrera
 
-<!--
-**Alanjcab/Alanjcab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Developer | IA Aplicada al Desarrollo de Software
 
-Here are some ideas to get you started:
+Soy estudiante de la **Tecnicatura Superior en Desarrollo de Software** en el ISFT N.º 204 y me apasiona crear soluciones tecnológicas para resolver problemas reales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente desarrollo proyectos Full Stack mientras continúo capacitándome en Inteligencia Artificial aplicada al desarrollo de software.
+
+---
+
+## 🚀 Tecnologías
+
+- Java
+- C++
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MySQL
+- MongoDB
+- Git
+- GitHub
+
+---
+
+## 📌 Actualmente
+
+- 🎓 Técnico Superior en Desarrollo de Software (ISFT N.º 204)
+- 🤖 Aprendiendo IA aplicada al desarrollo
+- 💻 Desarrollando proyectos Full Stack
+- 🌱 Aprendiendo nuevas tecnologías todos los días
+
+---
+
+## 📫 Contacto
+
+- 💼 LinkedIn: https://www.linkedin.com/in/alan-julian-cabrera-567273228
