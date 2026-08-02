@@ -2,7 +2,7 @@
 
 ## Full Stack Developer | IA Aplicada al Desarrollo de Software
 
-Soy estudiante de la **Tecnicatura Superior en Desarrollo de Software** en el ISFT N.º 204 y me apasiona crear soluciones tecnológicas para resolver problemas reales.
+Soy estudiante de la **Tecnicatura Superior en Desarrollo de Software** en el ISFT N.º 204 y me interesa desarrollar soluciones de software que resuelvan problemas reales y aporten valor a las personas y a las organizaciones.
 
 Actualmente desarrollo proyectos Full Stack mientras continúo capacitándome en Inteligencia Artificial aplicada al desarrollo de software.
 
